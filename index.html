@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Alex Jiangjun Yu</title>
+<meta name="claude:search" content="Personal academic website of Alex Jiangjun Yu, a Ph.D. student. One page with a live animation of coupled brain rhythms, a portrait and contact links in a sidebar, and sections for research, publications, experience, teaching, education and honors. Navy and orange, with serif body text.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Alex Jiangjun Yu, Ph.D. student at the University of Illinois Urbana-Champaign. Nonlinear filtering, cross-frequency coupling, and mean-field games and control.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="name" href="#home">Alex Jiangjun Yu</a>
+  <nav class="scroll" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#experience">Experience</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#education">Education</a>
+    <a href="files/Jiangjun_Yu_CV.pdf">CV</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="intro">
+    <h1>Alex Jiangjun Yu</h1>
+    <p>I build mathematical models of brain rhythms, and algorithms that recover hidden rhythms from a single noisy recording.</p>
+    <p class="post">Ph.D. student, <a href="https://mehta.mechse.illinois.edu/">Mehta Research Group</a><br>University of Illinois Urbana-Champaign</p>
+  </div>
+  <div class="model">
+    <canvas id="cfc" role="img" aria-label="Four scrolling traces. Three hidden rhythms, slow, middle and fast, where each one sets the amplitude of the next. Below them, the single noisy signal that is recorded."></canvas>
+    <div class="controls">
+      <label for="noise">Recording noise <output id="noise-value" for="noise">0.4</output></label>
+      <input type="range" id="noise" min="0" max="1" step="0.1" value="0.4">
+      <button type="button" id="pause">Pause</button>
+    </div>
+    <p class="note">The model from <a href="https://arxiv.org/abs/2612.15774">my recent paper</a>, running live. Each hidden rhythm sets the amplitude of the next faster one, and only the orange trace is recorded. The filtering problem is to recover the three blue traces from it.</p>
+  </div>
+</section>
+
+<div class="page">
+  <aside class="side" aria-label="Contact">
+    <img src="images/portrait.jpg" width="800" height="800" alt="Portrait of Alex Jiangjun Yu">
+    <div>
+      <ul>
+        <li><a href="mailto:jy48@illinois.edu">jy48@illinois.edu</a></li>
+        <li><a href="https://www.linkedin.com/in/alexjiangjunyu">LinkedIn</a></li>
+        <li><a href="https://github.com/AlexYu-009">GitHub</a></li>
+        <li><a href="https://arxiv.org/abs/2612.15774">arXiv paper</a></li>
+      </ul>
+      <a class="button" href="files/Jiangjun_Yu_CV.pdf">Download CV</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <section id="about">
+      <h2>About</h2>
+      <p>I am a Ph.D. student in Mechanical Science and Engineering at the University of Illinois Urbana-Champaign. I work in the Coordinated Science Laboratory with <a href="https://ece.illinois.edu/about/faculty/mehtapg">Prof. Prashant G. Mehta</a>.</p>
+      <p>Before Illinois, I received an M.S. in Financial Engineering from Columbia University, and B.S. degrees in Physics and in Joint Mathematics and Economics from UC San Diego. I also spent a year as a research analyst at Wanbo Investment Management in Tianjin.</p>
+    </section>
+
+    <section id="research">
+      <h2>Research</h2>
+      <p>I work on nonlinear filtering, mean-field games and control, and models of coupled oscillators, with applications in neuroscience.</p>
+      <p>Rhythms are everywhere in the brain, and they interact. The phase of a slow rhythm often sets the amplitude of a faster one, which is known as cross-frequency coupling. I study models in which this coupling is part of how the signal is generated, so that detecting it becomes an estimation problem.</p>
+      <p>More broadly, I am interested in what synchronization is for. Classical models explain how a population of oscillators falls into step, but not why it should. My group approaches this question through <a href="https://arxiv.org/abs/2502.00590">mean-field control</a> and <a href="https://faculty.eng.ufl.edu/meyn/wp-content/uploads/sites/671/archive/spm_files/OscillatorGame/OscillatorGame.html">mean-field games</a>, where a collective rhythm arises from the decisions of many interacting agents.</p>
+      <div class="topics">
+        <article>
+          <svg viewBox="0 0 320 150" aria-hidden="true"><path id="w1"/><path id="w2" class="hot"/></svg>
+          <h3>Cross-frequency coupling</h3>
+          <p>A slow rhythm shapes the amplitude of a fast one. I model this as a hierarchy of hidden phases behind one observed signal.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 320 150" aria-hidden="true"><g id="crowd"></g><path id="density" class="hot"/></svg>
+          <h3>Nonlinear filtering</h3>
+          <p>Particle filters built on optimal transport, with maps learned by neural networks. They can follow a posterior that has more than one peak.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 320 150" aria-hidden="true"><circle class="ring" cx="160" cy="75" r="55"/><path id="mean" class="hot"/><g id="osc"></g></svg>
+          <h3>Mean-field games and control</h3>
+          <p>Each oscillator responds to the distribution of all the others. Above a critical coupling, a synchronized cluster forms.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <ol class="rows">
+        <li>
+          <span class="tag strong">Preprint</span>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2612.15774">A Nonlinear Filtering Model of Cross-Frequency Coupling (CFC)</a></h3>
+            <p class="meta"><strong>Jiangjun Yu</strong>, Amirhossein Taghvaei, Howard Gritton and Prashant G. Mehta</p>
+            <p class="meta"><em>arXiv preprint arXiv:2612.15774</em>, December 2026</p>
+            <p>A generative model of phase-amplitude coupling: hidden phases in a nested hierarchy, observed through one noisy signal. An optimal transport particle filter recovers the phases, and stays close to the reference solution under strong phase noise, where the ensemble Kalman filter does not.</p>
+            <p class="links"><a href="https://arxiv.org/abs/2612.15774">arXiv</a> <a href="https://arxiv.org/pdf/2612.15774">PDF</a> <a href="https://doi.org/10.48550/arXiv.2612.15774">DOI</a></p>
+          </div>
+        </li>
+      </ol>
+
+      <h3 class="sub">Other work</h3>
+      <ol class="rows">
+        <li>
+          <span class="tag">Competition</span>
+          <div>
+            <h3>A Non-linear Pairs Trading Strategy: Clustering and Copula Models with Regime Adjustment</h3>
+            <p class="meta"><strong>Jiangjun Yu</strong>, Xiang Xu, Yihan Shao, Yifei Hu and Lize Cai</p>
+            <p class="meta"><em>The Annual IAQF Student Competition</em>, 2023</p>
+          </div>
+        </li>
+        <li>
+          <span class="tag">Poster</span>
+          <div>
+            <h3>House Price Index Analysis: Application of an Echo State Network Deep Learning Model for Prediction</h3>
+            <p class="meta">Johnson Hsu-Sheng Kou, <strong>Jiangjun Yu</strong> and Jason Goldsmith</p>
+            <p class="meta"><em>9th Annual Bloomberg-Columbia Machine Learning in Finance Workshop</em>, 2023</p>
+          </div>
+        </li>
+        <li>
+          <span class="tag">Thesis</span>
+          <div>
+            <h3>The identification of upholding effect for deployment of charging infrastructures on people's adoption towards electric vehicles</h3>
+            <p class="meta"><strong>Jiangjun Yu</strong></p>
+            <p class="meta"><em>Senior thesis</em>, UC San Diego, 2022</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <h3 class="sub">Research</h3>
+      <ol class="rows">
+        <li>
+          <time>Aug 2025 to now</time>
+          <div>
+            <h3>Nonlinear filtering and cross-frequency coupling</h3>
+            <p class="meta">University of Illinois Urbana-Champaign, with Prof. Prashant G. Mehta</p>
+          </div>
+        </li>
+        <li>
+          <time>Aug to Dec 2024</time>
+          <div>
+            <h3>Stochastic control theory and its application in pension fund management</h3>
+            <p class="meta">Tianjin University, with Prof. Ximin Rong and Prof. Hui Zhao</p>
+            <p>Modeled longevity risk in a pension fund, posed the portfolio problem as optimal stochastic control and derived the HJB equation. Used Stackelberg differential games to resolve time inconsistency and derive an equilibrium control.</p>
+          </div>
+        </li>
+        <li>
+          <time>Apr to Aug 2024</time>
+          <div>
+            <h3>Continuous reinforcement learning for a fluid dynamics model of traffic</h3>
+            <p class="meta">Columbia University, with Prof. Xuan Di</p>
+            <p>Derived a continuous-time reinforcement learning framework for LWR traffic models with stochastic perturbations, with proofs. Implemented the actor-critic algorithm with fewer learned parameters, improving time and space efficiency.</p>
+          </div>
+        </li>
+        <li>
+          <time>Sep 2022 to May 2023</time>
+          <div>
+            <h3>Analysis of the real estate market cycle</h3>
+            <p class="meta">Columbia University, with Prof. Ali Hirsa and Dr. Josh Panknin</p>
+            <p>Detected regime switches in the U.S. housing market with LSTM, GRU and echo state networks and a hidden Markov model, using over 30 years of data for 20 metropolitan areas.</p>
+          </div>
+        </li>
+        <li>
+          <time>Jun 2021 to Apr 2022</time>
+          <div>
+            <h3>Charging infrastructure and the size of the electric vehicle market</h3>
+            <p class="meta">UC San Diego, with Prof. Emanuel Vespa and Prof. Judson Boomhower</p>
+            <p>Senior thesis on electric vehicle adoption across the 58 counties of California, using panel data regression.</p>
+          </div>
+        </li>
+        <li>
+          <time>Feb to Jun 2021</time>
+          <div>
+            <h3>Advanced lung cancer image-gene mapping association analysis</h3>
+            <p class="meta">Taiyuan University of Technology, with Prof. Juanjuan Zhao</p>
+            <p>Built deep learning models for image-gene association analysis in Python and C++.</p>
+          </div>
+        </li>
+      </ol>
+
+      <h3 class="sub">Industry</h3>
+      <ol class="rows">
+        <li>
+          <time>Aug 2024 to Aug 2025</time>
+          <div>
+            <h3>Research Analyst, Wanbo Investment Management</h3>
+            <p class="meta">Tianjin State-owned Capital, Tianjin</p>
+            <p>Due diligence, five-year strategic plans and valuation for state-owned enterprises. Monitored stock positions with an algorithmic trading signal detector written with the team.</p>
+          </div>
+        </li>
+        <li>
+          <time>Jun to Jul 2021</time>
+          <div>
+            <h3>Consulting Analyst Intern, PwC China</h3>
+            <p class="meta">Beijing</p>
+            <p>Strategy and ESG consulting for state-owned enterprises and a real estate infrastructure project.</p>
+          </div>
+        </li>
+        <li>
+          <time>Jun to Jul 2020</time>
+          <div>
+            <h3>Research Analyst Intern, Tianjin State-owned Capital</h3>
+            <p class="meta">Tianjin</p>
+            <p>Quantitative research on changes in controlling shareholders and stock prices for more than 3,000 listed companies. Built the SQL database and an event-driven strategy in Python.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <ol class="rows">
+        <li>
+          <time>Fall 2026</time>
+          <div>
+            <h3>ME 360 Signal Processing</h3>
+            <p class="meta">Teaching Assistant, with Prof. Prashant G. Mehta, University of Illinois Urbana-Champaign</p>
+          </div>
+        </li>
+        <li>
+          <time>Fall 2023</time>
+          <div>
+            <h3>IEOR 3106 Stochastic Systems and Applications</h3>
+            <p class="meta">Course Assistant, with Prof. Kaizheng Wang, Columbia University</p>
+          </div>
+        </li>
+        <li>
+          <time>Spring 2022</time>
+          <div>
+            <h3>IEOR 4102 Stochastic Modeling for MSE</h3>
+            <p class="meta">Course Assistant, with Prof. Kaizheng Wang, Columbia University</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ol class="rows">
+        <li>
+          <time>2025 to now</time>
+          <div>
+            <h3>University of Illinois Urbana-Champaign</h3>
+            <p class="meta">Ph.D., Mechanical Science and Engineering, Coordinated Science Laboratory</p>
+          </div>
+        </li>
+        <li>
+          <time>2022 to 2023</time>
+          <div>
+            <h3>Columbia University</h3>
+            <p class="meta">M.S., Financial Engineering</p>
+          </div>
+        </li>
+        <li>
+          <time>2019 to 2022</time>
+          <div>
+            <h3>University of California San Diego</h3>
+            <p class="meta">B.S., Physics. B.S., Joint Mathematics and Economics. Minor in Computer Science.</p>
+            <p class="meta">Summa cum laude, with highest departmental distinction</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="honors">
+      <h2>Honors and leadership</h2>
+      <ol class="rows">
+        <li>
+          <time>2025 to 2026</time>
+          <div>
+            <h3>MechSE Distinguished Fellowship</h3>
+            <p class="meta">University of Illinois Urbana-Champaign</p>
+          </div>
+        </li>
+        <li>
+          <time>Spring 2023</time>
+          <div>
+            <h3>Financial Engineering Graduate Fellowship</h3>
+            <p class="meta">Columbia University</p>
+          </div>
+        </li>
+        <li>
+          <time>2022</time>
+          <div>
+            <h3>Phi Beta Kappa</h3>
+            <p class="meta">UC San Diego</p>
+          </div>
+        </li>
+        <li>
+          <time>Nov 2019 to Mar 2022</time>
+          <div>
+            <h3>Vice President, Chinese Union at UC San Diego</h3>
+            <p>Ran pre-departure orientation for more than 1,500 incoming students across California, airport pickup for nearly 1,000, and the Voice of UCSD singing competition.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </div>
+</div>
+</main>
+
+<footer id="contact">
+  <div>
+    <h2>Contact</h2>
+    <p><a class="mail" href="mailto:jy48@illinois.edu">jy48@illinois.edu</a></p>
+  </div>
+  <p>Department of Mechanical Science and Engineering<br>Coordinated Science Laboratory<br>University of Illinois Urbana-Champaign<br>1206 West Green Street, Urbana, Illinois 61801</p>
+  <p><a href="https://www.linkedin.com/in/alexjiangjunyu">LinkedIn</a><br><a href="https://github.com/AlexYu-009">GitHub</a><br><a href="https://mehta.mechse.illinois.edu/">Research group</a><br>Updated December 2026</p>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
