@@ -66,9 +66,8 @@
 
 \noindent Email: \href{mailto:jy48@illinois.edu}{\texttt{jy48@illinois.edu}}
 
-\noindent LinkedIn: \url{https://www.linkedin.com/in/alexjiangjunyu}
+\noindent Web: \url{https://alexyu-009.github.io/}; Linkedin: \url{https://www.linkedin.com/in/alexjiangjunyu}
 
-% \noindent New York, NY, 10027\hfill
 \end{center}
 
 \vspace{10pt}
@@ -138,13 +137,6 @@
 
 % Postdoc, University of Electronic Science and Technology of China, Chengdu, China, 2059 - 2060
 
-
-
-
-
-
-
-
 % % academic service
 % \cvsection{Academic Service}
 
@@ -178,17 +170,17 @@
 
 
 % % publication
-\section*{Publication}
-
+\cvsection{Publications}
 % \cvsubsection{Refereed Journal Articles}
 
 % \begin{enumerate}[resume]
 %     \item Fan Zhou, Xovee Xu*, Goce Trajcevski, Kunpeng Zhang. 2021. A survey of information cascade analysis: Models, predictions, and recent advances. \textit{ACM Computing Surveys (CSUR)}, vol. 54, no. 2, article 27, 36 pages, Mar 2021, doi:\href{https://xovee.cn/html/paper-redirects/csur2021.html}{10.1145/3433000}, \href{https://arxiv.org/abs/2005.11041}{arXiv:2005.11041}
 % \end{enumerate} 
-\cvsubsection{Refereed Conference Articles}
+
+\cvsubsection{Preprints}
 
 \begin{enumerate}[resume]
-    \item \textbf{Jiangjun Yu}, Amirhossein Taghvaei, Howard Gritton, and Prashant G. Mehta. 2026. A nonlinear filtering model of cross-frequency coupling (CFC). arXiv preprint arXiv:2612.15774, doi:\href{https://doi.org/10.48550/arXiv.2612.15774}{10.48550/arXiv.2612.15774}
+    \item \textbf{Jiangjun Yu}, Amirhossein Taghvaei, Howard Gritton, and Prashant G. Mehta. A nonlinear filtering model of cross-frequency coupling (CFC). \textit{arXiv preprint arXiv:2612.15774}, December 2026. doi:\href{https://doi.org/10.48550/arXiv.2612.15774}{10.48550/arXiv.2612.15774}
 \end{enumerate}
 
 
@@ -227,38 +219,43 @@
 
 % Research Experience
 \cvsection{Research Experience}
-\indent 
+\indent
 
-\textbf{Stochastic Control Theory and its Application in Pension Funds Management} 
+\textbf{Nonlinear Filtering Models of Cross-Frequency Coupling in Neural Oscillations}
 
-    \textbf{Tianjin University} \hfill Aug 2024 -- Dec 2024
+\textbf{University of Illinois at Urbana-Champaign} \hfill Aug 2025 -- Present
+
+{\it Supervisor: Professor Prashant G. Mehta} \hfill Urbana, IL
+
+\begin{itemize}[leftmargin=.5in]
+\itemsep0em
+    \item Standard analyses of \textbf{phase-amplitude coupling} in neural recordings depend on the choice of frequency bands and filters. Develop a generative model instead, in which hidden oscillator phases form a nested hierarchy and each slower rhythm sets the amplitude of the next faster one, so that inferring the coupling from a single noisy signal becomes a \textbf{nonlinear filtering} problem
+    \item Formulate the filter update as an \textbf{optimal transport} problem on the torus and establish existence, uniqueness, and the gradient form of the transport map; implement an ensemble Kalman filter and an optimal transport particle filter whose map is learned by neural networks from simulated samples, without evaluating the likelihood
+    \item In a three-oscillator example, the optimal transport filter matches the ensemble Kalman filter under weak phase noise and is 12 to 17 times closer to a reference particle filter under strong phase noise, where the posterior is multimodal; first-author preprint
+\end{itemize}
+
+\textbf{Stochastic Control Theory and its Application in Pension Funds Management}
+
+\textbf{Tianjin University} \hfill Aug 2024 -- Dec 2024
 
 {\it Supervisor: Professor Ximin Rong, Professor Hui Zhao} \hfill Tianjin, CN
 
 \begin{itemize}[leftmargin=.5in]
-% \addtolength{\itemindent}{0.5cm}
-\itemsep0em 
-    \item Model the \textbf{longevity risk} in pension fund structure using
-    function considering mortality and maximum age 
-    \item Structure the objective as an \textbf{optimal stochastic control} towards the pension portfolio and derive the \textbf{HJB equation}
-    \item Utilize the \textbf{Stackelberg Differential Games} resolving the time-inconsistency incurred in the parameters used in model and Derive equilibrium control for the pension structure
-    \item Participate in weekly discussions with the research group on recent developments of stochastic control theory and its application in financial mathematics  
+\itemsep0em
+    \item Modeled \textbf{longevity risk} in a pension fund through a mortality function with a maximum age, posed the management of the pension portfolio as an \textbf{optimal stochastic control} problem, and derived the \textbf{HJB equation}
+    \item Resolved the time inconsistency caused by the model parameters with \textbf{Stackelberg differential games} and derived the equilibrium control for the pension structure
 \end{itemize}
 
-
-\textbf{Application of Continuous Reinforcement Learning in Fluid Dynamics Model} 
+\textbf{Application of Continuous Reinforcement Learning in Fluid Dynamics Model}
 
 \textbf{Columbia University} \hfill Apr 2024 -- Aug 2024
 
 {\it Supervisor: Professor Xuan Di} \hfill Remote
 
 \begin{itemize}[leftmargin=.5in]
-% \addtolength{\itemindent}{0.5cm}
-\itemsep0em 
-    \item Analyze the intersection between LWR traffic models in continuous time and action space and linear quadratic control problem;
-    \item Derive \textbf{continuous Reinforcement Learning algorithms framework} used in learning LWR models with stochastic perturbations and Provide mathematical proofs;
-    \item Realize the \textbf{Actor-Critic Learning Algorithm code} and reduce the overall number of parameters learned;
-    \item \textbf{Increase both the time efficiency and space efficiency} with the new algorithm; Draft the algorithm and mathematical proof section for the research manuscript;
+\itemsep0em
+    \item Derived a \textbf{continuous-time reinforcement learning} framework, with mathematical proofs, for LWR traffic models with stochastic perturbations, building on their connection to linear-quadratic control
+    \item Implemented the \textbf{actor-critic algorithm} with fewer learned parameters, improving both time and space efficiency; drafted the algorithm and proof sections of the research manuscript
 \end{itemize}
 
 % \newpage
@@ -277,15 +274,12 @@
 
 \textbf{Columbia University} \hfill Sep 2022 -- May 2023
 
-{\it Supervisor: Professor Ali Hirsa, Dr. Josh Panknin} \hfill New York, NY 
+{\it Supervisor: Professor Ali Hirsa, Dr. Josh Panknin} \hfill New York, NY
 
 \begin{itemize}[leftmargin=.5in]
-% \addtolength{\itemindent}{0.5cm}
-\itemsep0em 
-    \item Detect the switch of cycles in the U.S. housing market, especially the housing price index, and the driven regime of the housing market
-    \item Employ deep learning architecture extended from RNN including \textbf{LSTM, GRU, and ESN} over 30 years of historical data over 20 metropolitan areas, with Brownian bridge data preprocessing, and \textbf{Hidden Markov Model} on regime detection to predict the future HPI
-    \item Tune parameters and conduct feature engineering with more than 20 macro factors to raise the accuracy and robustness of the deep learning model; Successfully predict the behavior of the housing market in the out-of-sampling process when compared with the actual market trajectory with the learning architecture
-    \item Draft the research report for the regime detection project; Graph the poster for the Annual Bloomberg-Columbia Machine Learning in Finance Conference
+\itemsep0em
+    \item Detected regime switches in the U.S. housing price index with recurrent architectures (\textbf{LSTM, GRU, and ESN}) and a \textbf{Hidden Markov Model}, using over 30 years of data for 20 metropolitan areas, more than 20 macro factors, and Brownian bridge preprocessing
+    \item The model's out-of-sample predictions tracked the actual market trajectory; drafted the research report and presented the work as a poster at the Bloomberg-Columbia Machine Learning in Finance Workshop (listed under Miscellaneous Work)
 \end{itemize}
 
 \textbf{Empirical Analysis of relationship between Charging Infrastructure and Electric Vehicle Market Size}
@@ -295,27 +289,20 @@
 {\it Supervisor: Professor Emanuel Vespa, Professor Judson Boomhower} \hfill La Jolla, CA
 
 \begin{itemize}[leftmargin=.5in]
-% \addtolength{\itemindent}{0.5cm}
-\itemsep0em 
-    \item Carry out senior thesis research regarding the adoption pattern of electric vehicles in 58 counties of California
-    \item Scrape data from U.S. Bureau of Economic Analysis and public sources; Preprocess the data using pandas and build up the database for analysis
-    \item Run panel data regression for empirical analysis with STATA and analyze the significance of variables 
-    \item Draft senior thesis using latex and defend the thesis to
-    the department committee
+\itemsep0em
+    \item Studied the adoption of electric vehicles across the 58 counties of California in a senior thesis, with a database built from the U.S. Bureau of Economic Analysis and other public sources
+    \item Ran panel data regressions in STATA and defended the thesis before the department committee (listed under Miscellaneous Work)
 \end{itemize}
 
 \textbf{Advanced Lung Cancer Image-Gene Mapping Association Analysis}
 
 \textbf{Taiyuan University of Technology} \hfill Feb 2021 -- Jun 2021
 
-{\it Supervisor: Professor Juanjuan Zhao} \hfill Remote 
+{\it Supervisor: Professor Juanjuan Zhao} \hfill Remote
 
 \begin{itemize}[leftmargin=.5in]
-% \addtolength{\itemindent}{0.5cm}
-\itemsep0em 
-    \item Participate in the compilation of \textbf{Advanced Lung Cancer Image-Gene Mapping Association Analysis} and \textbf{Intelligent Efficacy Assessment Method for Targeted Therapy}
-    \item Utilize Python and C++ to code with open-source deep learning frameworks including \textbf{Keras, Caffe2, and MX-Net} based on the Linux system
-    \item Analyze the efficiency for a large server combined with serial parallelism and hardware acceleration technology to configure deep learning architecture with Py-torch and Theano with the team
+\itemsep0em
+    \item Contributed to the compilation of \textbf{Advanced Lung Cancer Image-Gene Mapping Association Analysis} and \textbf{Intelligent Efficacy Assessment Method for Targeted Therapy}, coding in Python and C++ with open-source deep learning frameworks (\textbf{Keras, Caffe2, and MXNet}) on Linux
 \end{itemize}
 
 \cvsection{Miscellaneous Work}
@@ -340,7 +327,7 @@
 
 \hspace{2em}Course Assistant, with Prof. Kaizheng Wang, at Columbia University
 
-\textbf{IEOR 4102 Stochastic Modeling for MSE}\hfill Spring 2022
+\textbf{IEOR 4102 Stochastic Modeling for MSE}\hfill Spring 2023
 
 \hspace{2em}Course Assistant, with Prof. Kaizheng Wang, at Columbia University
 

@@ -96,7 +96,7 @@
             <h3><a href="https://arxiv.org/abs/2612.15774">A Nonlinear Filtering Model of Cross-Frequency Coupling (CFC)</a></h3>
             <p class="meta"><strong>Jiangjun Yu</strong>, Amirhossein Taghvaei, Howard Gritton and Prashant G. Mehta</p>
             <p class="meta"><em>arXiv preprint arXiv:2612.15774</em>, December 2026</p>
-            <p>A generative model of phase-amplitude coupling: hidden phases in a nested hierarchy, observed through one noisy signal. An optimal transport particle filter recovers the phases, and stays close to the reference solution under strong phase noise, where the ensemble Kalman filter does not.</p>
+            <p>A generative model of phase-amplitude coupling: hidden phases in a nested hierarchy, observed through one noisy signal. An optimal transport particle filter recovers the phases, and matches the ensemble Kalman filter under weak phase noise. Under strong phase noise, where the posterior is multimodal, it is 12 to 17 times closer to a reference particle filter in a three-oscillator example.</p>
             <p class="links"><a href="https://arxiv.org/abs/2612.15774">arXiv</a> <a href="https://arxiv.org/pdf/2612.15774">PDF</a> <a href="https://doi.org/10.48550/arXiv.2612.15774">DOI</a></p>
           </div>
         </li>
@@ -138,8 +138,9 @@
         <li>
           <time>Aug 2025 to now</time>
           <div>
-            <h3>Nonlinear filtering and cross-frequency coupling</h3>
+            <h3>Nonlinear filtering models of cross-frequency coupling in neural oscillations</h3>
             <p class="meta">University of Illinois Urbana-Champaign, with Prof. Prashant G. Mehta</p>
+            <p>Develop a generative model of phase-amplitude coupling that does not depend on a choice of frequency bands and filters, so that inferring the coupling from one noisy signal becomes a nonlinear filtering problem. Formulate the filter update as optimal transport on the torus, prove existence and uniqueness of the transport map, and learn the map with neural networks from simulated samples.</p>
           </div>
         </li>
         <li>
@@ -147,7 +148,7 @@
           <div>
             <h3>Stochastic control theory and its application in pension fund management</h3>
             <p class="meta">Tianjin University, with Prof. Ximin Rong and Prof. Hui Zhao</p>
-            <p>Modeled longevity risk in a pension fund, posed the portfolio problem as optimal stochastic control and derived the HJB equation. Used Stackelberg differential games to resolve time inconsistency and derive an equilibrium control.</p>
+            <p>Modeled longevity risk in a pension fund through a mortality function with a maximum age, posed the portfolio problem as optimal stochastic control and derived the HJB equation. Used Stackelberg differential games to resolve time inconsistency and derive an equilibrium control.</p>
           </div>
         </li>
         <li>
@@ -155,7 +156,7 @@
           <div>
             <h3>Continuous reinforcement learning for a fluid dynamics model of traffic</h3>
             <p class="meta">Columbia University, with Prof. Xuan Di</p>
-            <p>Derived a continuous-time reinforcement learning framework for LWR traffic models with stochastic perturbations, with proofs. Implemented the actor-critic algorithm with fewer learned parameters, improving time and space efficiency.</p>
+            <p>Derived a continuous-time reinforcement learning framework for LWR traffic models with stochastic perturbations, with proofs, building on their connection to linear-quadratic control. Implemented the actor-critic algorithm with fewer learned parameters, improving time and space efficiency.</p>
           </div>
         </li>
         <li>
@@ -163,7 +164,7 @@
           <div>
             <h3>Analysis of the real estate market cycle</h3>
             <p class="meta">Columbia University, with Prof. Ali Hirsa and Dr. Josh Panknin</p>
-            <p>Detected regime switches in the U.S. housing market with LSTM, GRU and echo state networks and a hidden Markov model, using over 30 years of data for 20 metropolitan areas.</p>
+            <p>Detected regime switches in the U.S. housing price index with LSTM, GRU and echo state networks and a hidden Markov model, using over 30 years of data for 20 metropolitan areas and more than 20 macro factors. Out-of-sample predictions tracked the actual market trajectory. Presented as a poster at the Bloomberg-Columbia workshop.</p>
           </div>
         </li>
         <li>
@@ -171,7 +172,7 @@
           <div>
             <h3>Charging infrastructure and the size of the electric vehicle market</h3>
             <p class="meta">UC San Diego, with Prof. Emanuel Vespa and Prof. Judson Boomhower</p>
-            <p>Senior thesis on electric vehicle adoption across the 58 counties of California, using panel data regression.</p>
+            <p>Senior thesis on electric vehicle adoption across the 58 counties of California, using panel data regression on a database built from the U.S. Bureau of Economic Analysis and other public sources. Defended before the department committee.</p>
           </div>
         </li>
         <li>
@@ -179,7 +180,7 @@
           <div>
             <h3>Advanced lung cancer image-gene mapping association analysis</h3>
             <p class="meta">Taiyuan University of Technology, with Prof. Juanjuan Zhao</p>
-            <p>Built deep learning models for image-gene association analysis in Python and C++.</p>
+            <p>Contributed to work on image-gene association analysis and on assessing the efficacy of targeted therapy, coding in Python and C++ with Keras, Caffe2 and MXNet.</p>
           </div>
         </li>
       </ol>
