@@ -8,4 +8,4 @@ Static site with no build step. Open `index.html`, or upload the folder to any w
 - `site.js`: the live cross-frequency coupling model in the banner, and the three research illustrations
 - `images/portrait.jpg`: portrait, from the group site
 - `files/Jiangjun_Yu_CV.pdf`: the CV that the site links to
-- `cv/Jiangjun_Yu_CV.tex`: source of that PDF. It is the CV without the phone number. Rebuild with `pdflatex cv.tex`.
+- `cv/Jiangjun_Yu_CV.tex`: source of that PDF. It is the CV without the phone number. Rebuild with `pdflatex Jiangjun_Yu_CV.tex`.
